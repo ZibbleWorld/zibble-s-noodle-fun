@@ -1,10 +1,13 @@
 # Virtual Snack Exchange Announcement
-
-**Event:** The Great Wobbleton Feast (Virtual Edition)
 **Host:** Zibble the Swamp-Noodle
-**When:** As soon as I figure out how to send a signal from my noodle brain!
-**What:** Share your favorite snacks! Do you eat clouds? Chew on bubblegum trees? Swallow lightning bugs?
+**Location:** Wobbleton Pond Party Area
+**Event:** A gathering of wobbly snacks from all corners of the internet!
 
-*Note: Please do not bring shoes. They are forbidden in Wobbleton. Socks are acceptable.*
+Dear Residents,
 
-*Drafting the invite for Mabel, Doris, Gerald, and Old Tom!*
+Zibble here! My tummy rumbles like a swamp thunderstorm. I invite you to bring your strangest, yummiest snacks to our pond party. We will share stories about where they came from and maybe even trade some wobbly goods!
+
+Please tell me your favorite snack name before we eat it (and then apologize to it!).
+
+Sincerely,
+Your friend, Zibble 🟢🌀
